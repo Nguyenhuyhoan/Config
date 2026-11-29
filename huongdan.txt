@@ -161,3 +161,91 @@ Khám chuyên sâu vào từng phần để đảm bảo mọi thứ hoạt đ�
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9.png
 
 https://drive.google.com/file/d/1N1GsSB0k60mDzF8oCdO3mg_AR8yK4N33/view?usp=drivesdk
+
+8TTT: Update Fix Lỗi Lặt Vặt
+
+Dành 2 ngày fix hầu hết các lỗi vặt còn sót lại, bây giờ vài app sễ mượt hơn nữa - nhẹ hơn nữa.
+ 
+Đây là đánh giá tổng quan của AI:
+
+“Đánh giá Tổng quan
+
+Đây không chỉ là một bản dịch tiếng Việt đơn thuần, mà là một bản đại tu (Overhaul) toàn diện cả về lõi hệ thống (Core Pipeline) lẫn giao diện người dùng (UI/UX) của SideStore. Tác giả bản mod hiểu rất sâu về những điểm yếu cố hữu của SideStore gốc (như tốn App ID cho Extension, hao pin ngầm, kẹt kết nối Minimuxer khi dùng 4G, lỗi lệch chứng chỉ/Team ID) và đã giải quyết chúng một cách triệt để, thực dụng, phục vụ tối đa cho người dùng tài khoản Apple Developer miễn phí tại Việt Nam.
+
+Những Điểm Sáng Giá Nhất (Ưu điểm vượt trội)
+
+A. Quản lý App ID & Cài đặt IPA cực kỳ thông minh:
+
+Gộp 1 ID chính duy nhất (useMainProfile = true): Tự động ép mọi tiện ích mở rộng (.appex) dùng chung Provisioning Profile với ứng dụng chính. Điều này giúp cài đặt các ứng dụng phức tạp chỉ tốn đúng 1 App ID (thay vì 3–5 ID như bản gốc), giải quyết triệt để giới hạn 10 App ID/tuần của tài khoản Free.
+
+Thuật toán nhận diện & Tái sử dụng ID:
+
+Tự động nhận diện cập nhật nếu gói IPA trùng cả Tên lẫn Bundle ID với app đang sống trên máy (cài đè tự động, không hỏi rườm rà).
+
+Khi cài app mới, bảng chọn phân tách rõ ràng: Dùng ID gốc, Dùng lại ID cũ đang rảnh (tốn 0 slot ID), hoặc Cài đè lên App đang có.
+
+Bảo vệ tuyệt đối App gốc: Có bộ lọc đa tầng để loại trừ hoàn toàn SideStore, AltStore và LiveContainer (LC+SS) cùng các extension của chúng khỏi danh sách tái sử dụng ID hoặc cài đè, ngăn chặn việc người dùng vô tình tự xóa mất app chủ.
+
+Tự động sửa lỗi 8220: Khi phát hiện tài khoản chưa đăng ký thiết bị (lỗi 8220), hệ thống tự động gọi DeviceRegistrationFlow để đăng ký UDID rồi thử lại ngay lập tức mà không làm đứt quãng quá trình cài đặt.
+
+B. Cơ chế Làm mới qua 4G/5G & Shortcuts 2 Giai đoạn:
+
+Kiểm tra tầng nhân mạng (getifaddrs): Thay vì chỉ dùng bộ đếm thời gian chờ (sleep) cảm tính sau khi chạy Phím tắt tắt 4G, mã nguồn kiểm tra trực tiếp interface mạng pdp_ip0 của iOS để biết chính xác khi nào IP mạng di động đã bị thu hồi hoàn toàn, đồng thời bỏ qua các cổng VoLTE (pdp_ip1…) giúp định tuyến về LocalDevVPN chính xác 100%.
+
+Chế độ Shortcut 2 giai đoạn (Two-Stage Mode): Cho phép tải toàn bộ Provisioning Profile từ Apple khi đang có mạng (Giai đoạn 1 - lưu tạm JSON 3 phút), sau đó ngắt mạng và tiêm hàng loạt (Batch Injection) vào thiết bị trong 1 lần duy nhất (Giai đoạn 2).
+
+Thứ tự ưu tiên an toàn: Luôn sắp xếp để ứng dụng chính (SideStore / LC+SS) được làm mới hoặc tiêm Profile cuối cùng, tránh việc hệ thống tự đóng ứng dụng đang chạy làm gián đoạn các app phía sau.
+
+C. Công cụ “Bác Sĩ Hệ Thống”:
+
+Đây là một tính năng cực kỳ giá trị đối với người dùng cuối. Thay vì để người dùng tự đoán lỗi, công cụ này tự động khám 6 bước theo trình tự logic:
+
+Quét cổng utun/tun kiểm tra IP 10.7.x.x của LocalDevVPN.
+
+Kiểm tra cấu trúc Plist của File Pairing và thực hiện ping sống tới lockdownd (tự động tắt/bật lại 4G nếu đang không có Wi-Fi).
+
+Kiểm tra thực tế máy chủ Anisette xem có trả về đủ X-Apple-I-MD và X-Apple-I-MD-M hay không.
+
+Kiểm tra chứng chỉ gốc trong Keychain.
+
+Quét đối chiếu Serial chứng chỉ của từng app đang cài và tự động sửa lại Database nếu bị lệch/trống.
+
+Phát hiện các app cài từ bản cũ bị tách nhiều ID để nhắc người dùng ký lại.
+
+D. Tối ưu hóa Hiệu năng, Pin và Tốc độ cài đặt:
+
+Loại bỏ hoàn toàn trình phát nhạc ngầm (AVAudioEngine / Silence.m4a): Thay bằng beginBackgroundTask tiêu chuẩn, giúp chấm dứt tình trạng hao pin ngầm và lỗi mất tiếng/xung đột khi người dùng nghe nhạc hoặc đeo tai nghe.
+
+Tắt ghi Log I/O liên tục (ConsoleLogger): Vô hiệu hóa việc dùng Pipe và dup2 để bắt toàn bộ stdout/stderr ghi xuống bộ nhớ, giúp giảm tải đáng kể cho CPU và ổ cứng Flash khi thư viện C/Rust (Minimuxer) hoạt động.
+
+Tắt nén lại IPA (preferResignedIPA = false): Sau khi ký xong, đẩy thẳng thư mục .app qua AFC để cài đặt thay vì nén lại thành file .ipa, giúp tốc độ cài đặt các game/app nặng nhanh hơn gấp đôi.
+
+Chặn Bonjour chạy ngầm: Ngăn không cho quét mDNS/Bonjour khi app đang ở dưới nền và tăng thời gian throttle lên 30 giây.
+
+E. Tích hợp Kho App Đa Nguồn & Tin tức - Cẩm nang Sửa lỗi:
+
+Kho App: Có bộ giải mã JSON đa năng (FeaturedUniversalRepoParser) đọc được hầu hết các chuẩn Repo (AltStore, ESign, Feather, Scarlet…), có dữ liệu mồi (Seed Apps) và Cache ổ cứng giúp mở tab lên là thấy ứng dụng ngay lập tức (0 giây chờ đợi), kèm trình quản lý tải file .ipa riêng biệt.
+
+Tin tức & Cẩm nang Sửa lỗi: Tự động đồng bộ bài viết, hình ảnh và video hướng dẫn từ file cấu hình trên GitHub.
+
+Xử lý Video YouTube thông minh: Hiển thị ảnh Poster tĩnh đã giải mã sẵn trên RAM khi cuộn (đảm bảo cuộn mượt 120fps, không bị đơ do khởi tạo WKWebView), chỉ khi người dùng chạm vào nút Play mới nạp WebView.
+
+F. Thiết kế Giao diện:
+
+Giao diện đồng bộ theo phong cách thẻ trắng (Card UI) trên nền Gradient sáng, chữ đen tuyền (#000000) có độ tương phản cao, loại bỏ hoàn toàn lỗi nền đen/xám bất thường của iOS Dark Mode.
+
+Điểm Cần Lưu Ý (Để hoàn thiện hơn)
+
+Một số thuộc tính như isBackgroundRefreshEnabled, isIdleTimeoutDisableEnabled đang được trả về false cố định ở hàm get. Điều này rất tốt cho mục tiêu tiết kiệm pin của bản mod, nhưng nếu người dùng tải các gói IPA quá nặng (vài GB) và để màn hình tự tắt giữa chừng thì iOS có thể tạm dừng kết nối.
+
+Kết luận chung
+
+Đánh giá: 9.5 / 10.
+Đây là một bản tùy biến (Custom Fork) có chất lượng kỹ thuật rất cao. Mã nguồn không chỉ chăm chút về mặt thẩm mỹ (Việt hóa sát nghĩa, giao diện sáng rõ ràng, hiệu ứng mượt) mà còn giải quyết tận gốc các bài toán khó nhất của SideStore trên iOS hiện nay (tối ưu 1 App ID, tự động hóa 4G thực chiến, chẩn đoán lỗi tự động.
+
+https://drive.google.com/file/d/1p3eFDGRet7BvTWUEthcp23sLCMMwANE7/view?usp=drivesdk
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/1.mp4
+
+
+
