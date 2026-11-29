@@ -162,7 +162,7 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9.png
 
 https://drive.google.com/file/d/1N1GsSB0k60mDzF8oCdO3mg_AR8yK4N33/view?usp=drivesdk
 
-8TTT: Update Fix Lỗi Lặt Vặt
+8TTT: Update Fix Lỗi Lặt Vặt 29/11
 
 Dành 2 ngày fix hầu hết các lỗi vặt còn sót lại, bây giờ vài app sễ mượt hơn nữa - nhẹ hơn nữa.
  
