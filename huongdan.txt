@@ -77,7 +77,7 @@ Nếu bạn đã làm cách trên mà vẫn bị lỗi, có thể file Pairing c
 Hiện tại, Apple đang quét gắt gao và chặn các máy chủ giả lập mang tên “macOS” (thường báo lỗi HTTP 503 khiến bạn không thể đăng nhập Apple ID trên cả SideStore lẫn SideInstaller). Để vượt qua đợt quét này, cộng đồng đã bổ sung cấu hình máy chủ mới sử dụng danh tính “Mac OS X” cũ hơn để lách luật.
 
 PHẦN 1: ĐỐI VỚI SIDESTORE BẢN MOD (GIAO DIỆN TIẾNG VIỆT)
-Bước 1: Mở tab Cài đặt → chọn Máy chủ Anisette → tắt mục Use On-Device Anisette (nếu đang bật) → tại danh sách máy chủ bên dưới, tích chọn Lill q (anisette.lillq.me) hoặc SideStore (New) → nhấn Xong.
+Bước 1: Mở tab Cài đặt → chọn Máy chủ Anisette → tắt mục Tự Động và tắt mục Use On-Device Anisette (nếu có mục này) → tại danh sách máy chủ bên dưới, tích chọn Lill q (anisette.lillq.me) hoặc SideStore (New) → nhấn Xong.
 Bước 2: Quay lại Cài đặt → vào Tùy chỉnh giao diện & người dùng → chọn Cấu hình máy khách Anisette.
 Bước 3: Kéo xuống mục ĐỒNG BỘ TỪ MÁY CHỦ ANISETTE (dòng Đồng bộ cấu hình máy chủ) → nhấn nút Tải về → đợi khung thông số mở ra thì nhấn vào nút Áp Dụng Vào Cấu Hình Hiện Tại → kéo lên một chút nhấn tiếp nút Lưu Cấu Hình Tùy Chỉnh.
 Bước 4: Nhấn nút Quay lại (góc trên bên trái) để về màn hình Tùy chỉnh người dùng → nhấn vào dòng Đặt lại dữ liệu adi.pb (chữ màu hồng) → chọn Đặt lại & Đăng xuất.
