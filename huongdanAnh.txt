@@ -104,6 +104,6 @@ An incredibly valuable feature for end-users. Instead of leaving users to guess 
 		•	Rating: 9.5 / 10.
 	•	This is a custom fork of exceptionally high technical quality. The codebase not only polishes the aesthetics (accurate localization, clean bright UI, smooth animations) but also fundamentally solves the hardest challenges facing SideStore on iOS today (1-App-ID optimization, reliable cellular automation, and automated diagnostics).”
 
-https://drive.google.com/file/d/1p3eFDGRet7BvTWUEthcp23sLCMMwANE7/view?usp=drivesdk
+https://drive.google.com/file/d/1yvZQGd6GM7po0bsHPrP7SIDKfh1FBO_4/view?usp=drivesdk
 
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Hoa.png
