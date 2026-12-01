@@ -1,0 +1,109 @@
+
+4TTT: SideStore “VPN Blindness” Bug (VPN Not Detected)
+
+Everything seems to be set up correctly on your end (VPN is green/connected, the pairing file is valid, the device is properly paired, and there are no system errors). However, when you open SideStore to install an IPA or refresh all apps, it throws an error saying: “VPN not connected or 127.0.0.1 tunnel not found.”
+
+Root Cause: This is due to iOS’s strict network security and RAM management mechanisms. Sometimes, even though the LocalDevVPN app shows it is active (green), iOS has silently killed the internal loopback “tunnel” in the background, or SideStore’s process gets stuck and fails to recognize this virtual network.
+
+How to Fix:
+
+	1.	Restart your device, OR toggle Developer Mode OFF and ON again (Note: Toggling Developer Mode will also require a device restart).
+	•	Why this works: Restarting your device or toggling Developer Mode forces iOS to restart lockdownd and usbmuxd—two core system services responsible for communicating with your Pairing file and paired device. Sometimes these services freeze, causing iOS to reject connections from SideStore even if the VPN is running.
+	2.	Regenerate the Pairing File: If the method above doesn’t work, your Pairing file might have been slightly corrupted after recent iOS updates. Plug your device into a computer, use jitterbugpair to generate a fresh Pairing file, and import it back into SideStore.
+
+5TTT: Latest Login Fix - Nov 22 (Apple Error 503)
+
+Currently, Apple is aggressively scanning and blocking emulated servers identifying as “macOS” (which usually triggers an HTTP 503 error, preventing you from signing into your Apple ID on both SideStore and SideInstaller). To bypass this wave, the community has added a new server configuration that spoofs an older “Mac OS X” identity.
+
+PART 1: FOR MODDED SIDESTORE (VIETNAMESE UI)
+
+(Note: Menu names are translated for context, followed by original Vietnamese text)
+
+	•	Step 1: Open the Cài đặt (Settings) tab → select Máy chủ Anisette (Anisette Servers) → turn OFF Use On-Device Anisette (if enabled) → from the server list below, select Lill q (anisette.lillq.me) or SideStore (New) → tap Xong (Done).
+	•	Step 2: Go back to Cài đặt (Settings) → go to Tùy chỉnh giao diện & người dùng (UI & User Customizations) → select Cấu hình máy khách Anisette (Anisette Client Configuration).
+	•	Step 3: Scroll down to ĐỒNG BỘ TỪ MÁY CHỦ ANISETTE (Sync Server Headers) → tap Tải về (Fetch) → wait for the parameters box to expand, then tap Áp Dụng Vào Cấu Hình Hiện Tại (Load into Current Overrides) → scroll up slightly and tap Lưu Cấu Hình Tùy Chỉnh (Save Customizations).
+	•	Step 4: Tap the Quay lại (Back) button (top-left corner) to return to User Customizations → tap Đặt lại dữ liệu adi.pb (Reset adi.pb - pink text) → select Đặt lại & Đăng xuất (Reset & Sign Out).
+	•	Step 5: Turn ON LocalDevVPN first → return to the main Cài đặt (Settings) screen → tap Đăng nhập bằng ID Apple (Sign in with Apple ID) and log back into your account.
+	•	Step 6: Right after signing in, two pop-ups will automatically appear to revoke your old certificate and generate a new one → tap Thu hồi chứng chỉ (Revoke Certificate - red text), and immediately confirm on the second pop-up. The system will automatically revoke the old certificate, issue a new one, and re-sign LC+SS/SideStore for you. (If you accidentally tap Cancel, you will need to go to Certificate Management in Settings to manually revoke and create a new one).
+	•	Step 7: Switch to the Ứng dụng (My Apps) tab → Long Press on each app in the list → select Ký lại chứng chỉ (Resign) one by one so all your apps work normally again.
+
+PART 2: FOR ORIGINAL SIDESTORE (ENGLISH UI)
+
+	•	Step 1: Open the Settings tab → select Anisette Servers → turn OFF Use On-Device Anisette → select Lill q (anisette.lillq.me) or SideStore (New) from the list.
+	•	Step 2: Go back to Settings → scroll down to User Customizations → select Anisette Client Configuration.
+	•	Step 3: Scroll down to Sync Server Headers → tap Fetch → tap Load into Current Overrides → then tap Save Customizations.
+	•	Step 4: Go back to User Customizations → tap Reset adi.pb → confirm Reset & Sign Out.
+	•	Step 5: Turn ON LocalDevVPN first → go back to the main Settings screen → tap Sign in with Apple ID and log back in.
+	•	Step 6: Right after signing in, two pop-ups (“Already Has a Development Certificate” and certificate creation) will automatically appear → tap Revoke Certificate (red text) and confirm immediately on the second pop-up. The system will automatically revoke the old certificate, issue a new one, and re-sign LC+SS/SideStore.
+	•	Step 7: Go to the My Apps tab → Long Press on each app → select Resign for every app in your list to finish.
+
+PART 3: FOR SIDEINSTALLER USERS
+
+You must update SideInstaller to the latest version. This update already sets anisette.lillq.me as the default server and automatically spoofs Mac OS X 10.15.7, allowing you to smoothly sign into your Apple ID again without getting blocked by Apple.
+
+8TTT: Minor Bug Fixes Update - Nov 29
+
+Spent 2 days squashing almost all remaining minor bugs. The app is now even smoother and lighter than before.
+
+Here is an overall review generated by AI:
+
+	“Overall Review
+
+	This is not just a simple Vietnamese translation; it is a complete overhaul of both SideStore’s Core Pipeline and UI/UX. The mod developer has a deep understanding of the inherent flaws in the original SideStore (such as wasting App IDs on Extensions, background battery drain, Minimuxer connection freezes on cellular data, and certificate/Team ID mismatches) and has resolved them thoroughly and practically—tailored specifically to maximize the experience for free Apple Developer account users.
+
+	Standout Features (Major Advantages)
+
+	A. Ultra-Smart App ID Management & IPA Installation:
+
+		•	Single Main ID Merging (useMainProfile = true): Automatically forces all app extensions (.appex) to share the same Provisioning Profile as the main app. Complex apps now only consume 1 single App ID (instead of 3–5 IDs like the original version), completely solving the 10 App IDs/week limit for free accounts.
+	•	Smart ID Detection & Reuse Algorithm:
+	•	Automatically detects updates if the IPA matches both the Name and Bundle ID of an already installed app (auto-overwrites without annoying prompts).
+	•	When installing a new app, the prompt gives clear choices: Use Original ID, Reuse an Idle Old ID (uses 0 ID slots), or Overwrite an Existing App.
+	•	Absolute Host App Protection: Features a multi-layered filter to completely exclude SideStore, AltStore, LiveContainer (LC+SS), and their extensions from the ID reuse or overwrite lists, preventing users from accidentally deleting their host apps.
+	•	Auto-Fix for Error 8220: When detecting an unregistered device (Error 8220), the system automatically triggers DeviceRegistrationFlow to register the UDID and retries immediately without interrupting the installation.
+
+	B. Cellular (4G/5G) Refresh Mechanism & Two-Stage Shortcuts:
+
+		•	Network Interface Kernel Check (getifaddrs): Instead of relying on a guesswork delay timer (sleep) after running a Shortcut to turn off cellular data, the code directly checks iOS’s pdp_ip0 network interface to know the exact moment the cellular IP is completely revoked, while ignoring VoLTE ports (pdp_ip1…), ensuring 100% accurate routing back to LocalDevVPN.
+	•	Two-Stage Shortcut Mode: Allows downloading all Provisioning Profiles from Apple while connected to the internet (Stage 1 - caches JSON for 3 minutes), then disconnects from the network to batch-inject them into the device all at once (Stage 2).
+	•	Safe Priority Queue: Always schedules the host app (SideStore / LC+SS) to be refreshed or injected last, preventing iOS from closing the active app mid-process and interrupting other apps in the queue.
+
+	C. Built-in “System Doctor” Tool:
+An incredibly valuable feature for end-users. Instead of leaving users to guess what went wrong, this tool runs a logical 6-step automated diagnostic:
+
+		1.	Scans utun/tun ports to verify LocalDevVPN’s 10.7.x.x IP.
+	2.	Validates the Pairing File’s Plist structure and sends a live ping to lockdownd (automatically toggles cellular data off/on if Wi-Fi isn’t available).
+	3.	Live-tests the Anisette server to ensure it properly returns both X-Apple-I-MD and X-Apple-I-MD-M headers.
+	4.	Verifies the root certificate in the Keychain.
+	5.	Cross-checks the certificate Serial of every installed app and auto-repairs the Database if mismatched or empty.
+	6.	Detects apps installed from older versions that split into multiple IDs and reminds the user to re-sign them.
+
+	D. Performance, Battery, and Installation Speed Optimizations:
+
+		•	Completely Removed Background Audio Player (AVAudioEngine / Silence.m4a): Replaced with standard beginBackgroundTask, ending background battery drain and fixing audio cutouts/conflicts when listening to music or using headphones.
+	•	Disabled Continuous I/O Logging (ConsoleLogger): Disabled the use of Pipe and dup2 to capture stdout/stderr to memory, significantly reducing CPU load and Flash storage wear when C/Rust libraries (Minimuxer) are running.
+	•	Disabled IPA Re-compression (preferResignedIPA = false): After signing, it pushes the .app directory directly via AFC for installation instead of re-zipping it into an .ipa file, making the installation of heavy games/apps more than twice as fast.
+	•	Blocked Background Bonjour: Prevents mDNS/Bonjour scanning while the app is in the background and increases throttle time to 30 seconds.
+
+	E. Multi-Source App Repo & News / Troubleshooting Guide:
+
+		•	App Repo: Includes a universal JSON parser (FeaturedUniversalRepoParser) compatible with almost all Repo standards (AltStore, ESign, Feather, Scarlet…), complete with Seed Apps and disk caching so apps load instantly (0-second wait) upon opening the tab, alongside a dedicated .ipa download manager.
+	•	News & Troubleshooting Guide: Automatically syncs articles, images, and video tutorials from a GitHub config file.
+	•	Smart YouTube Video Handling: Displays pre-decoded static Poster images in RAM while scrolling (ensuring buttery-smooth 120fps scrolling with zero WKWebView initialization lag), loading the WebView only when the user actually taps Play.
+
+	F. UI Design:
+
+		•	Unified white Card UI style over a bright Gradient background with high-contrast pure black text (#000000), completely eliminating weird black/gray background glitches caused by iOS Dark Mode.
+
+	Points to Note (For Future Improvement)
+
+		•	Certain properties like isBackgroundRefreshEnabled and isIdleTimeoutDisableEnabled are hardcoded to return false in their getters. While great for the mod’s battery-saving goals, if a user downloads a massive IPA (several GBs) and lets the screen turn off mid-way, iOS might pause the connection.
+
+	Final Verdict
+
+		•	Rating: 9.5 / 10.
+	•	This is a custom fork of exceptionally high technical quality. The codebase not only polishes the aesthetics (accurate localization, clean bright UI, smooth animations) but also fundamentally solves the hardest challenges facing SideStore on iOS today (1-App-ID optimization, reliable cellular automation, and automated diagnostics).”
+
+https://drive.google.com/file/d/1p3eFDGRet7BvTWUEthcp23sLCMMwANE7/view?usp=drivesdk
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Hoa.png
