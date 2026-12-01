@@ -79,7 +79,7 @@ Hiện tại, Apple đang quét gắt gao và chặn các máy chủ giả lập
 PHẦN 1: ĐỐI VỚI SIDESTORE BẢN MOD (GIAO DIỆN TIẾNG VIỆT)
 Bước 1: Mở tab Cài đặt → chọn Máy chủ Anisette → tắt mục Tự Động và tắt mục Use On-Device Anisette (nếu có mục này) → tại danh sách máy chủ bên dưới, tích chọn Lill q (anisette.lillq.me) hoặc SideStore (New) → nhấn Xong.
 Bước 2: Quay lại Cài đặt → vào Tùy chỉnh giao diện & người dùng → chọn Cấu hình máy khách Anisette.
-Bước 3: Kéo xuống mục ĐỒNG BỘ TỪ MÁY CHỦ ANISETTE (dòng Đồng bộ cấu hình máy chủ) → nhấn nút Tải về → đợi khung thông số mở ra thì nhấn vào nút Áp Dụng Vào Cấu Hình Hiện Tại → kéo lên một chút nhấn tiếp nút Lưu Cấu Hình Tùy Chỉnh.
+Bước 3: Kéo xuống mục ĐỒNG BỘ TỪ MÁY CHỦ ANISETTE → nhấn nút Tải về → đợi khung thông số mở ra thì nhấn vào nút Áp Dụng Vào Cấu Hình Hiện Tại → kéo lên một chút nhấn tiếp nút Lưu Cấu Hình Tùy Chỉnh.
 Bước 4: Nhấn nút Quay lại (góc trên bên trái) để về màn hình Tùy chỉnh người dùng → nhấn vào dòng Đặt lại dữ liệu adi.pb (chữ màu hồng) → chọn Đặt lại & Đăng xuất.
 Bước 5: Bật LocalDevVPN lên trước → quay lại màn hình chính của tab Cài đặt → nhấn Đăng nhập bằng ID Apple và tiến hành đăng nhập lại tài khoản của bạn.
 Bước 6: Ngay khi đăng nhập xong, ứng dụng sẽ tự động bật 2 bảng thông báo thu hồi chứng chỉ và tạo chứng chỉ mới → bạn nhấn chọn Thu hồi chứng chỉ (chữ màu đỏ) và nhấn tiếp ngay trên bảng thông báo thứ 2 để hệ thống tự động thu hồi chứng chỉ cũ, tạo chứng chỉ mới rồi tự động ký lại luôn cho LC+SS/SideStore (Nếu lỡ bấm Hủy thì bạn mới cần vào mục Quản lý chứng chỉ (Certificate) trong Cài đặt để thu hồi và tạo mới thủ công).
