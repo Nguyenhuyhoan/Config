@@ -243,7 +243,7 @@ Kết luận chung
 Đánh giá: 9.5 / 10.
 Đây là một bản tùy biến (Custom Fork) có chất lượng kỹ thuật rất cao. Mã nguồn không chỉ chăm chút về mặt thẩm mỹ (Việt hóa sát nghĩa, giao diện sáng rõ ràng, hiệu ứng mượt) mà còn giải quyết tận gốc các bài toán khó nhất của SideStore trên iOS hiện nay (tối ưu 1 App ID, tự động hóa 4G thực chiến, chẩn đoán lỗi tự động.”
 
-https://drive.google.com/file/d/1p3eFDGRet7BvTWUEthcp23sLCMMwANE7/view?usp=drivesdk
+https://drive.google.com/file/d/14jUpVsDG2bkzOXesIoe0ZuVOnQMB7zxi/view?usp=drivesdk
 
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Hoa.png
 
