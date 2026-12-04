@@ -1,7 +1,5 @@
 1TTT: HD Fix Login SideStore Gốc
 
-https://youtube.com/shorts/SNX5VWqveDQ?si=8GTIcVgMOVB7_Exz
-
 Bước 1: Mở ứng dụng SideStore, vào mục Settings (Cài đặt - biểu tượng bánh răng ở góc dưới) → Kéo xuống tìm và chọn User Customizations.
 
 Bước 2: Tìm dòng On-Device Anisette và TẮT công tắc của nó đi.
