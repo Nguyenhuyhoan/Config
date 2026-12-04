@@ -249,3 +249,18 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Hoa.png
 
 
 
+9TTT: Bản Cập Nhật Ngày 4/12 - Thông Minh & Tự Động Hơn
+
+Thiết lập hoàn toàn tự động → Chỉ cần cài đặt và mở ứng dụng lần đầu tiên, hệ thống sẽ tự động nhận diện các cấu hình còn thiếu và thiết lập tự động đầy đủ ngay lập tức.
+
+Kiểm tra máy chủ thông minh → Mỗi khi mở ứng dụng, hệ thống sẽ âm thầm kiểm tra kết nối. Nếu máy chủ ổn định, hệ thống sẽ không làm phiền bạn; nếu phát hiện lỗi, hệ thống sẽ lập tức thông báo và tự động dò - đề xuất các máy chủ tốt nhất để bạn lựa chọn.
+
+Lưu ý quan trọng → Tính năng “Kiểm tra máy chủ thông minh” chỉ hỗ trợ khi bạn đã đăng nhập tài khoản vào SideStore, giúp kiểm tra sâu và phát hiện chính xác các máy chủ “sống thực” - “sống ảo” (báo trực tuyến nhưng lỗi ngầm) mà phương pháp kiểm tra thông thường không thể nhận ra.
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Fix1.png
+
+https://youtube.com/shorts/SNX5VWqveDQ?si=8GTIcVgMOVB7_Exz
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/1.mp4
+
+https://drive.google.com/file/d/1yrgmeJ6A7F9lDsl7dA23zPXZpBVfcGUD/view?usp=drivesdk
