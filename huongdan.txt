@@ -230,3 +230,35 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Toi4.png
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Toi5.png
 
 https://drive.google.com/file/d/1ATVbWapObPuf_ml00kS2fTWWI87SptCV/view?usp=drivesdk
+
+10TTT:Update Mục Hỏi Đáp 7/12
+
+Thêm mục Hỏi Đáp trong tab “Tổng quan”, nếu bạn có điều gì cần hỏi thì hãy vào mục này 😂
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/10.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/11.png
+
+https://drive.google.com/file/d/1GyCHek0S2647BIC1CP5pzLwxwES7jSKq/view?usp=drivesdk
+
+12TTT:Update 11/12 Dùng Egern VPN thay thế cho LocalDevVPN
+
+Hiện tại, do LocalDevVPN đã bị gỡ khỏi App Store, mình đã tìm kiếm và thử nghiệm thành công ứng dụng thay thế mang tên Egern VPN với hiệu quả hoạt động tương đương.
+
+✨ Chi tiết bản cập nhật mới:
+
+Thêm mới: Hướng dẫn cấu hình chi tiết và Phím tắt tự động gia hạn ứng dụng hằng ngày qua 4G + Egern VPN.
+
+Tối ưu: Cải thiện cơ chế tự động gia hạn hằng ngày qua 4G, giúp hệ thống chạy mượt mà và ổn định hơn cho cả LocalDevVPN lẫn Egern VPN.
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/1eg.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/2eg.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/3eg.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/4eg.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/5eg.png
+
+https://drive.google.com/file/d/1XJAcigPl1u2xQLjnyA2kChpYmWrdbhfG/view?usp=drivesdk
