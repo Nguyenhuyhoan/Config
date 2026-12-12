@@ -271,3 +271,5 @@ https://drive.google.com/file/d/1XJAcigPl1u2xQLjnyA2kChpYmWrdbhfG/view?usp=drive
 Anh em lưu ý: Egern bản mới không còn dùng Phím tắt để gia hạn tự động hằng ngày được nữa nhé. Khả năng cao là nhà phát triển sợ bị Apple “sờ gáy” và gỡ khỏi App Store nên đã khoá tính năng Loopback (kết nối lockdownd) rồi.
 
 Vì vậy, hãy ráng giữ lại bản cũ hoặc LocalDevVPN 😂
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Luuy.png
