@@ -272,4 +272,25 @@ Anh em lưu ý: Egern bản mới không còn dùng Phím tắt để gia hạn 
 
 Vì vậy, hãy ráng giữ lại bản cũ hoặc LocalDevVPN nhé 😂
 
+Trang Clash nói:
+
+“ Nói một nhận định gây sốc: thời đại loopback trên iOS đã kết thúc.
+
+Ngày 10 tháng 12, LocalDevVPN bị Apple gỡ khỏi kho ứng dụng với lý do “hỗ trợ sideload”. Sau đó, một đợt dọn dẹp bắt đầu:
+
+Đã xác nhận bị xóa
+- Loon 3.5.4 (ngày 10 tháng 12): xóa tính năng IP Rewrite, phía chính thức nói loopback dựa trên tính năng này, nhằm “tạm tránh rủi ro từ Apple”.
+- Quantumult X bản chính thức 1.9.1 (ngày 11 tháng 12): đã xóa reflected routes. Tính năng này mới được thêm vào bản chính thức 1.9.0 ngày 3 tháng 12, một tuần sau đã bị xóa.
+- sing-box MT: nhà phát triển xác nhận trên X chính thức rằng họ tự gỡ ứng dụng khỏi kho và sẽ gửi lại sau khi xóa loopback; hiện kho ứng dụng đã khôi phục phiên bản 1.14.12.
+- Clash: ngày 11 tháng 12, kênh Telegram chính thức thông báo xóa loopback cục bộ tích hợp trên iOS, TestFlight iOS 1.0.21 (247) đã triển khai — các thiết lập loopback trong cấu hình sẽ bị bỏ qua hoàn toàn, không báo lỗi, còn Mac và Apple TV không thay đổi.
+- Surge: tài liệu hướng dẫn chính thức đã xác nhận, iOS 6.2.0+ / Mac 6.13.0+ xóa hành động reflect của IP Rewrite, 10.7.0.1 = reflect dù có ghi vào cũng không còn tác dụng.
+
+Chưa có bằng chứng
+- Shadowrocket: kênh Telegram chính thức không có thông báo liên quan.
+- Stash: chưa có bằng chứng bị xóa, các bản cập nhật gần đây ngược lại đang sửa lỗi loopback.
+
+Loon, Quantumult X, Clash, sing-box MT, Surge lần lượt ra tay, xu hướng đã rất rõ: Apple nhắm vào loopback dùng để hỗ trợ sideload và bật JIT, các bên đều đang gỡ phần loopback trước để tự bảo vệ mình.
+
+Nếu phiên bản bạn đang dùng vẫn dùng được loopback, đừng vội nâng cấp, hãy xem ghi chú cập nhật trước.”
+
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Luuy.jpeg
