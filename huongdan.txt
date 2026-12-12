@@ -264,3 +264,7 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/5eg.png
 https://youtube.com/shorts/BkaWu7dfvQg?si=pZL7M3lG6RR1Wdn3
 
 https://drive.google.com/file/d/1XJAcigPl1u2xQLjnyA2kChpYmWrdbhfG/view?usp=drivesdk
+
+
+13TTT: Lưu Ý Egern Bản Mới
+Egern bản mới hiện không thể dùng Phím tắt để gia hạn hằng ngày được nữa. Có thể do nhà phát triển lo ngại bị Apple gỡ ứng dụng khỏi App Store (hoặc vì một lý do nào khác), nên đã ngừng hỗ trợ kết nối Loopback (lockdownd) phục vụ việc gia hạn tự động.
