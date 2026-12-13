@@ -310,7 +310,7 @@ Bước 1: Tải file IPA của iPadn tại link dưới đây, sau đó cài đ
 
 https://github.com/mengangs/ipadn/releases/tag/v2.3.5
 
-https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9ege.png
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9ege.jpg
 
 Bước 2: Mở iPadn, chuyển sang tab Account và đăng nhập Apple ID của bạn (tài khoản bạn vẫn dùng để tải app trên App Store):
 
