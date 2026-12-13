@@ -294,3 +294,42 @@ Loon, Quantumult X, Clash, sing-box MT, Surge lần lượt ra tay, xu hướng 
 Nếu phiên bản bạn đang dùng vẫn dùng được loopback, đừng vội nâng cấp, hãy xem ghi chú cập nhật trước.”
 
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Luuy.jpeg
+
+
+14TTT: Hướng Dẫn Tải Ứng Dụng Phiên Bản Cũ Hoặc Đã Bị Xóa Khỏi App Store
+
+Hiện tại, Apple đang siết chặt các ứng dụng VPN tạo loopback hỗ trợ sideload, khiến hầu hết các nhà phát triển phải loại bỏ tính năng này trong những bản cập nhật mới nhất.
+
+Điều này gây nhiều bất tiện cho anh em dùng sideload. Giải pháp cứu cánh lúc này là iPadn – công cụ cho phép tải trực tiếp các phiên bản cũ từ App Store (như Egern bản cũ vẫn còn loopback), hoặc thậm chí tải lại cả những app đã bị gỡ như LocalDevVPN:
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/8ege.png
+
+Hướng dẫn thực hiện:
+
+Bước 1: Tải file IPA của iPadn tại link dưới đây, sau đó cài đặt vào máy bằng công cụ bất kỳ (ở đây mình dùng LiveContainer):
+
+https://github.com/mengangs/ipadn/releases/tag/v2.3.5
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9ege.png
+
+Bước 2: Mở iPadn, chuyển sang tab Account và đăng nhập Apple ID của bạn (tài khoản bạn vẫn dùng để tải app trên App Store):
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/1ege.png
+
+Bước 3: Chuyển sang tab Search và tìm kiếm ứng dụng cần tải:
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/2ege.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/3ege.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/4ege.png
+
+Bước 4: Kéo xuống mục “Filter by date range” để xem danh sách các phiên bản cũ và chọn tải bản phù hợp. (Ví dụ với Egern, mình chọn tải bản 2.21.0 vì vẫn còn hỗ trợ loopback):
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/5ege.png
+
+Bước 5: Đợi tải xong, bạn qua tab Download, nhấn Install để cài đặt và mở lên sử dụng như bình thường:
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/6ege.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/7ege.png
