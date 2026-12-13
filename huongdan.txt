@@ -306,9 +306,7 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/8ege.png
 
 Hướng dẫn thực hiện:
 
-Bước 1: Tải file IPA của iPadn tại link dưới đây, sau đó cài đặt vào máy bằng công cụ bất kỳ (ở đây mình dùng LiveContainer):
-
-https://github.com/mengangs/ipadn/releases/tag/v2.3.5
+Bước 1: Tìm trên google “iPadn github” và Tải file IPA của iPadn về, sau đó cài đặt vào máy bằng công cụ bất kỳ (ở đây mình dùng LiveContainer):
 
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9ege.jpg
 
