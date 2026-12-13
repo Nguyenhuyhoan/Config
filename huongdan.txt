@@ -306,7 +306,7 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/8ege.png
 
 Hướng dẫn thực hiện:
 
-Bước 1: Tìm trên google “iPadn github” và Tải file IPA của iPadn về, sau đó cài đặt vào máy bằng công cụ bất kỳ (ở đây mình dùng LiveContainer):
+Bước 1: Tìm trên google “iPadn github” và vài trang đầu tiên. Tải file ipa của iPadn về, sau đó cài đặt vào máy bằng công cụ bất kỳ (ở đây mình dùng LiveContainer):
 
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/9ege.jpg
 
