@@ -296,7 +296,7 @@ Nếu phiên bản bạn đang dùng vẫn dùng được loopback, đừng vộ
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/Luuy.jpeg
 
 
-14TTT: Hướng Dẫn Tải Ứng Dụng Phiên Bản Cũ Hoặc Đã Bị Xóa Khỏi App Store
+14TTT: Guide: Tải App Bản Cũ Hoặc Đã Bị Xóa Khỏi AppStore
 
 Hiện tại, Apple đang siết chặt các ứng dụng VPN tạo loopback hỗ trợ sideload, khiến hầu hết các nhà phát triển phải loại bỏ tính năng này trong những bản cập nhật mới nhất.
 
