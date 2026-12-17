@@ -308,7 +308,7 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/7ege.png
 
 Bản cập nhật mới mang đến các cải tiến nổi bật sau:
 
-• Tối ưu mạnh mẽ phương pháp Refresh All Apps qua 4G + VPN; nâng cấp tốc độ kiểm tra ngầm máy chủ hiện tại cũng như quét tổng thể danh sách máy chủ ngay khi mở app.
+• Tối ưu mạnh mẽ phương pháp Refresh All Apps qua 4G + VPN + Phím tắt; nâng cấp tốc độ kiểm tra ngầm máy chủ hiện tại cũng như quét tổng thể danh sách máy chủ ngay khi mở app.
 
 • Bổ sung tính năng “Tự động kiểm tra máy chủ”: Định kỳ khoảng 5 tiếng tự động chạy ngầm 1 lần mà không cần mở ứng dụng. Nếu phát hiện lỗi, hệ thống sẽ tự động dò tìm và chuyển ngay sang máy chủ ổn định, tốc độ nhanh nhất. Quá trình xử lý cực nhanh chỉ từ 5 – 10 giây, siêu nhẹ và hầu như không gây hao pin. (Lưu ý: Tính năng chỉ hoạt động khi máy có kết nối mạng, đã bật “Làm mới ứng dụng trong nền” cho LiveContainer trong Cài đặt và không ở chế độ Tiết kiệm pin).
 
