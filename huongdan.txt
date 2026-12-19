@@ -317,21 +317,3 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/15TTT.png
 https://drive.google.com/file/d/1cZYFq8tY_jDS2Pv0Eiq45QcqMdtHNs7U/view?usp=drivesdk
 
 
-
-
-16TTT: Update 19/12 Hệ Thống Làm Mới App Siêu Thông Minh
-
-Bản cập nhật lần này tập trung đại tu toàn diện “bộ não” gia hạn ứng dụng tự động băng Phím tắt dưới nền! 😂✨
-
-✨ Những nâng cấp đáng giá nhất trong bản này:
-
-🔄 Tự động “chữa lành” các lỗi vặt ngầm khi Làm mới tất cả app bằng Phím tắt tự động: Tự động làm mới lại phiên đăng nhập khi bị trôi hạn nhẹ và tự xử lý hàng loạt tình huống nghẽn kết nối ngầm trước khi báo lỗi, giúp tỷ lệ gia hạn thành công đạt mức tối đa.
-
-🌙 Tối ưu sâu cơ chế chạy ngầm băng Phím tắt khi máy đang khóa qua đêm. Hệ thống tự biết lúc nào máy đang ngủ để âm thầm xử lý gọn gàng dưới nền, tuyệt đối không bật đòi mở khóa giữa chừng làm đứt quãng Phím tắt của anh em.
-
-🛡️ Chống tràn RAM & Bảo vệ Phím tắt tới bước cuối cùng: Bổ sung cơ chế “giữ nhịp” chuyển giao giữa 2 giai đoạn làm mới 4G, chống bị iOS thu hồi bộ nhớ giữa chừng. Dù mạng chập chờn hay có sự cố bất ngờ, luồng chạy vẫn đảm bảo cho Phím tắt đi trọn vẹn tới bước cuối để tự động bật lại 4G/Wi-Fi và ngắt VPN an toàn, không bao giờ để máy rơi vào cảnh sáng dậy bị mất mạng.
-
-https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16TTT.mp4
-
-https://drive.google.com/file/d/1bujFysgIV9Nd4jU3aL7rpXykCJqtaBcE/view?usp=drivesdk
-
