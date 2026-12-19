@@ -1,8 +1,6 @@
 4TTT: Lỗi SideStore Mù VPN
 Mọi thứ bạn làm đều ok (VPN đã bật xanh, file ghép nối chuẩn, thiết bị ghép nối chuẩn, máy không báo lỗi gì), nhưng vào SideStore để cài ipa hay refresh all app thì nó lại báo lỗi “Chưa bật VPN hoặc Không có đường hầm 127.0.0.1”.
 
-https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16TTT.mp4
-
 Nguyên nhân sâu xa là do cơ chế bảo mật mạng và quản lý RAM của iOS. Đôi khi, dù ứng dụng LocalDevVPN báo đã bật (màu xanh), nhưng thực chất “đường hầm” (tunnel) kết nối nội bộ đã bị iOS ngắt ngầm, hoặc tiến trình của SideStore bị kẹt không nhận diện được mạng ảo này.
 
 Cách Khắc Phục:
@@ -306,7 +304,7 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/7ege.png
 
 
 
-15TTT: Update 16/12 - Tối Ưu Refresh 4G Qua Phím Tắt & Tự Động Dò Máy Chủ
+15TTT: Update 16/12 Tối Ưu Refresh 4G Qua Phím Tắt & Tự Động Dò Máy Chủ
 
 Bản cập nhật mới mang đến các cải tiến nổi bật sau:
 
@@ -317,3 +315,25 @@ Bản cập nhật mới mang đến các cải tiến nổi bật sau:
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/15TTT.png
 
 https://drive.google.com/file/d/1cZYFq8tY_jDS2Pv0Eiq45QcqMdtHNs7U/view?usp=drivesdk
+
+
+
+
+16TTT: Update 19/12 Hệ Thống Làm Mới App Siêu Thông Minh
+
+Bản cập nhật lần này tập trung đại tu toàn diện “bộ não” gia hạn ứng dụng tự động băng Phím tắt dưới nền! 😂✨
+
+✨ Những nâng cấp đáng giá nhất trong bản này:
+
+🔄 Tự động “chữa lành” các lỗi vặt ngầm khi Làm mới tất cả app bằng Phím tắt tự động: Tự động làm mới lại phiên đăng nhập khi bị trôi hạn nhẹ và tự xử lý hàng loạt tình huống nghẽn kết nối ngầm trước khi báo lỗi, giúp tỷ lệ gia hạn thành công đạt mức tối đa.
+
+🌙 Tối ưu sâu cơ chế chạy ngầm băng Phím tắt khi máy đang khóa qua đêm. Hệ thống tự biết lúc nào máy đang ngủ để âm thầm xử lý gọn gàng dưới nền, tuyệt đối không bật đòi mở khóa giữa chừng làm đứt quãng Phím tắt của anh em.
+
+🛡️ Chống tràn RAM & Bảo vệ Phím tắt tới bước cuối cùng: Bổ sung cơ chế “giữ nhịp” chuyển giao giữa 2 giai đoạn làm mới 4G, chống bị iOS thu hồi bộ nhớ giữa chừng. Dù mạng chập chờn hay có sự cố bất ngờ, luồng chạy vẫn đảm bảo cho Phím tắt đi trọn vẹn tới bước cuối để tự động bật lại 4G/Wi-Fi và ngắt VPN an toàn, không bao giờ để máy rơi vào cảnh sáng dậy bị mất mạng.
+
+🔔 Báo cáo Tiếng Việt rõ ràng & Thông báo tức thì: Đồng bộ sạch đẹp toàn bộ Lịch Sử Làm Mới và Nhật Ký Lỗi sang tiếng Việt dễ hiểu. Nếu chẳng may sóng sánh quá yếu làm gia hạn hụt, ứng dụng sẽ bắn thông báo báo rõ nguyên nhân ngay lập tức để anh em nắm bắt mà không cần mò vào tận nơi kiểm tra.
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16TTT.mp4
+
+https://drive.google.com/file/d/1bujFysgIV9Nd4jU3aL7rpXykCJqtaBcE/view?usp=drivesdk
+
