@@ -331,8 +331,6 @@ Bản cập nhật lần này tập trung đại tu toàn diện “bộ não”
 
 🛡️ Chống tràn RAM & Bảo vệ Phím tắt tới bước cuối cùng: Bổ sung cơ chế “giữ nhịp” chuyển giao giữa 2 giai đoạn làm mới 4G, chống bị iOS thu hồi bộ nhớ giữa chừng. Dù mạng chập chờn hay có sự cố bất ngờ, luồng chạy vẫn đảm bảo cho Phím tắt đi trọn vẹn tới bước cuối để tự động bật lại 4G/Wi-Fi và ngắt VPN an toàn, không bao giờ để máy rơi vào cảnh sáng dậy bị mất mạng.
 
-🔔 Báo cáo Tiếng Việt rõ ràng & Thông báo tức thì trên màn hình khoá: Đồng bộ sạch đẹp toàn bộ Lịch Sử Làm Mới và Nhật Ký Lỗi sang tiếng Việt dễ hiểu. Nếu chẳng may sóng sánh quá yếu làm gia hạn hụt, ứng dụng sẽ bắn thông báo báo rõ nguyên nhân ngay lập tức để anh em nắm bắt mà không cần mò vào tận nơi kiểm tra.
-
 https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16TTT.mp4
 
 https://drive.google.com/file/d/1bujFysgIV9Nd4jU3aL7rpXykCJqtaBcE/view?usp=drivesdk
