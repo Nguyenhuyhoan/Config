@@ -1,6 +1,8 @@
 4TTT: Lỗi SideStore Mù VPN
 Mọi thứ bạn làm đều ok (VPN đã bật xanh, file ghép nối chuẩn, thiết bị ghép nối chuẩn, máy không báo lỗi gì), nhưng vào SideStore để cài ipa hay refresh all app thì nó lại báo lỗi “Chưa bật VPN hoặc Không có đường hầm 127.0.0.1”.
 
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16TTT.mp4
+
 Nguyên nhân sâu xa là do cơ chế bảo mật mạng và quản lý RAM của iOS. Đôi khi, dù ứng dụng LocalDevVPN báo đã bật (màu xanh), nhưng thực chất “đường hầm” (tunnel) kết nối nội bộ đã bị iOS ngắt ngầm, hoặc tiến trình của SideStore bị kẹt không nhận diện được mạng ảo này.
 
 Cách Khắc Phục:
