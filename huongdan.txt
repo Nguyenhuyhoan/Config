@@ -317,3 +317,27 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/15TTT.png
 https://drive.google.com/file/d/1cZYFq8tY_jDS2Pv0Eiq45QcqMdtHNs7U/view?usp=drivesdk
 
 
+16TTT: Update 20/12 Làm Mới Qua Phím Tắt Siêu Thông Minh
+
+✨ Điểm sáng trong bản cập nhật này:
+
+🔓 Cố gắng vượt qua giới hạn ngủ đông của IOS khi iPhone khóa màn hình và ngủ qua đêm: Tinh chỉnh giúp hệ thống đọc chứng chỉ và tài khoản mượt mà như lúc bạn đang mở máy.
+
+⚡ Gia hạn thần tốc: Lược bỏ một nửa các bước kiểm tra rườm rà với Apple, rút ngắn tối đa thời gian chạy ngầm và luôn khôn khéo gia hạn app chủ sau cùng để không tự ngắt chính mình.
+
+🛡️ Chống kẹt Phím tắt: Dù đêm đó mạng chập chờn hay Apple bảo trì không làm mới các app được, ứng dụng vẫn xử lý êm đẹp để Phím tắt vẫn luôn chạy trọn vẹn đến bước cuối cùng tắt VPN và bật lại mạng cho máy, chấm dứt cảnh sáng ngủ dậy thấy máy mất sạch 4G/Wi-Fi.
+
+❄️ Xử lý các pha nghẽn ngầm: Âm thầm xử lý các pha nghẽn ngầm -  kết nối vặt vãnh ở hậu trường, đẩy tỷ lệ gia hạn thành công tự động lên mức cao hơn rất nhiều so với phiên bản trước.
+
+🏵️ Tinh chỉnh & Đồng bộ giao diện: Chăm chút lại bố cục cho Giao diện đồng nhất và liền mạch.
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16ttt1.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16ttt2.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/16ttt3.mp4
+
+https://drive.google.com/file/d/1e6o9gXNQbIZTOG6gULni0_03wHbp8lml/view?usp=drivesdk
+
+
+
