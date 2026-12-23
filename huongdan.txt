@@ -341,3 +341,30 @@ https://drive.google.com/file/d/1YPaG20PWvLuBfNiOJ_Ns83W5UDMy3n8u/view?usp=drive
 
 
 
+17TTT:Update 23/12 Kiểm Tra Ngầm & Tự Chốt Máy Chủ V3 Thế Hệ Mới
+
+✨ Điểm sáng trong bản cập nhật này:
+
+🚀 Kiểm duyệt máy chủ 3 tầng & Tự động đổi không cần hỏi: Ngay khi mở app, hệ thống âm thầm quét song song toàn bộ danh sách máy chủ theo chuẩn V3 mới nhất — tự động gạch tên các máy chủ V1 đời cũ, máy chủ "sống ảo" hoặc lệch giờ, ưu tiên chọn máy chủ hệ macOS mượt nhất và tự chốt chuyển luôn cho bạn nếu máy chủ cũ gặp sự cố.
+
+❄️ Thông báo hiển thi máy chủ lúc mới vào app cũng được thu gọn thành dải thẻ nhỏ trên cùng tự tắt sau 5 giây, không khóa cảm ứng nên bạn vẫn thoải mái thao tác mọi thứ bên dưới như bình thường.
+
+🧠 Bắt bài lỗi "Hết hạn phiên (1100)" ảo & Tự cứu tài khoản ngầm: Khi gặp một máy chủ dở chứng báo lỗi hết hạn đăng nhập giả, hệ thống không vội làm phiền bạn mà tự nhảy sang máy chủ khác để kiểm chứng chéo. Nếu phiên Apple hết hạn thật, app sẽ tự động đăng nhập ngầm ở hậu trường để nối lại phiên luôn mà bạn không cần nhập lại mật khẩu hay mã 2FA.
+
+🛡️ Hai khoang định danh dự phòng & Cách ly máy chủ lỗi: Trang bị sẵn 2 khoang dữ liệu định danh (chính & dự phòng) tự động xoay vòng khi cần. Máy chủ nào bị Apple từ chối sẽ bị đưa vào diện "cách ly" 30 phút để không làm vướng các lần cài app tiếp theo, đồng thời nạp sẵn dữ liệu nóng để bạn bấm Cài IPA hay Gia hạn là chạy vèo ngay.
+
+⚡ Nhớ phiên thông minh & Biết "nhường đường" tức thì: Nếu máy chủ vừa được kiểm tra tốt trong 25 phút gần nhất, khi mở lại app hệ thống chỉ lướt ping siêu tốc trong chớp mắt để tránh bị Apple soi. Đặc biệt, hễ bạn chạm tay bấm Cài đặt hay Làm mới ứng dụng, trình kiểm tra ngầm sẽ lập tức rút lui trong 0.25 giây để nhường trọn 100% tốc độ mạng cho bạn.
+
+🩺 Nâng cấp Bác Sĩ Hệ Thống: Mục khám Máy chủ trong Bác Sĩ Hệ Thống nay hiển thị rõ từng bước dò máy chủ V3, phân biệt rành mạch giữa "lỗi do máy chủ" và "lỗi do tài khoản Apple ID".
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/17ttt1.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/17ttt2.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/17ttt3.mp4
+
+https://drive.google.com/file/d/1VGe7R8ehOtHTGw1vLp31ens8UrxBcs-7/view?usp=drivesdk
+
+
+
+
