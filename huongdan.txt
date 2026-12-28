@@ -366,5 +366,31 @@ https://raw.githubusercontent.com/Nguyenhuyhoan/Test/main/17ttt3.mp4
 https://drive.google.com/file/d/1VGe7R8ehOtHTGw1vLp31ens8UrxBcs-7/view?usp=drivesdk
 
 
+18TTT:Update 28/12: Hỗ trợ tối ưu Lara F2, Đề xuất Máy chủ & Tinh chỉnh tổng thể
+
+💡 Lara F2 là gì?
+Lara F2 là công cụ mã nguồn mở hỗ trợ tùy biến hệ thống iOS và vượt giới hạn 3 ứng dụng (Bypass 3-app limit) trên các thiết bị iPhone/iPad chưa jailbreak.
+
+✨	Phiên bản hỗ trợ: Tập trung từ iOS 27.0 đến iOS 27.2.1.
+
+🚀 Có gì mới trong bản LiveContainer + SideStore này?
+
+Tương thích tối ưu với Lara F2: Bổ sung các tinh chỉnh chuyên sâu giúp kết hợp mượt mà và ổn định nhất với Lara F2 (lưu ý: thiết bị cần nằm trong dải phiên bản iOS mà Lara F2 hỗ trợ).
+
+Gợi ý Máy chủ Anisette chuẩn xác: Trong tab Cài đặt, mục Máy chủ Anisette nay hiển thị trực quan đâu là máy chủ hoạt động Tốt và đã qua kiểm chứng thực tế với Apple, giúp bạn dễ dàng lựa chọn.
+
+Tinh chỉnh & Tối ưu tổng thể: Cải thiện hiệu năng chung, tối ưu giao diện và độ ổn định của hệ thống - hoàn thiện trải nghiệm sử dụng mượt mà hơn trên toàn bộ ứng dụng.
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Ipaa/main/SiidaStore/Pic/18ttt1.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Ipaa/main/SiidaStore/Pic/18ttt2.png
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Ipaa/main/SiidaStore/Pic/18ttt3.mp4
+
+https://drive.google.com/file/d/16ZiB4eTvlPO3rIz3mQVJipYjqsTUlB9-/view?usp=drivesdk
+
+
+
+
 
 
