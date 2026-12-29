@@ -394,5 +394,30 @@ https://drive.google.com/file/d/16ZiB4eTvlPO3rIz3mQVJipYjqsTUlB9-/view?usp=drive
 
 
 
+19TTT:Update 29/12 Fix Lỗi Đăng Nhập Tạm Thời
+
+⚠️ Lưu ý quan trọng:
+Đây là bản vá tạm thời (không chính thức) nhằm khắc phục tình trạng lỗi đăng nhập SideStore hiện tại, chưa phải bản fix chính thức từ đội ngũ SideStore. Bản cập nhật này tích hợp bộ vá thử lại đăng nhập (sign-in retries) từ BariStore (do @itzzArshad triển khai với sự hỗ trợ của AI). Vì vậy, nếu bản cũ bạn đang dùng vẫn ổn thì không cần nâng cấp, hãy chờ bản fix chính thức từ đội ngũ SideStore. Còn nếu lỡ bản cũ không đăng nhập được, hãy thử bản này.
+
+✨ Các điểm sửa lỗi nổi bật trong bản này:
+
+🔧 Fix lỗi 503: Đổi chuỗi định danh thiết bị mặc định sang <Mac OS X;...> thay vì <macOS;...> (đang bị Apple từ chối). Các cấu hình ghi đè cũ đã lưu trên máy cũng tự động được chỉnh lại cho chuẩn.
+
+🔄 Fix lỗi -29004: Khi danh tính (identity) bị Apple từ chối, hệ thống tự động tạo danh tính mới (kèm số serial giả lập) và tự thử đăng nhập lại, tối đa 20 lần trên mỗi máy chủ (qua 2 máy chủ).
+
+🔑 Fix lỗi -20970: Các yêu cầu xác thực mật khẩu nay khai báo rõ tên ứng dụng gửi yêu cầu.
+
+🌐 Tự động lọc & chuyển Máy chủ: Hệ thống tự bỏ qua các máy chủ đang sập hoặc sử dụng thư viện Android của Apple, rồi tự động chuyển sang máy chủ tiếp theo.
+
+🛡️ Cơ chế bảo vệ tài khoản: Tự động dừng thử lại ngay lập tức nếu phát hiện sai mật khẩu, bị giới hạn lượt (rate limit) hoặc tài khoản bị khóa. Nhấn Hủy (Cancel) sẽ dừng tiến trình thử lại ngay lập tức.
+
+♻️ Giữ ổn định khi Gia hạn (Refresh): Luôn giữ nguyên danh tính đang hoạt động tốt cho đến khi Apple chấp nhận danh tính mới, và tuyệt đối không bao giờ tráo sang danh tính dùng chung của máy chủ.
+
+📌 Ghi chú: Cơ chế thử lại được port từ BariStore (giấy phép MIT), tạm dùng ổn định trong thời gian chờ bản vá chính thức từ đội ngũ SideStore.
+
+https://raw.githubusercontent.com/Nguyenhuyhoan/Ipaa/main/SiidaStore/Pic/19ttt.mp4
+
+https://drive.google.com/file/d/1AYoAZrGNBiBPOFNiDYxXeOOhoozL5Wng/view?usp=drivesdk
+
 
 
